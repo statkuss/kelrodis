@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<title>Kelrodis – mentorystė ir mokymasis jaunimui</title>
+<meta name="claude:search" content="Nevyriausybinės organizacijos „Kelrodis“ svetainė ir projekto planas: nemokama mentorystė ir mokymosi pagalba jaunimui mažesniuose miestuose. Puslapyje rodomas logotipas, spalvos, veiklos modelis, pajamų šaltiniai ir kontaktų forma. Panaši į jaunimo NVO ar savanorystės platformos svetainę.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Public+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#f1f5f6;--surface:#fff;--ink:#14232b;--muted:#4c5f68;--teal:#0f6b7a;--teal-d:#0a4a55;--sun:#f5b700;--line:#d3dee2;--on-teal:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1a20;--surface:#15262e;--ink:#e8f0f2;--muted:#9db3bb;--teal:#3fb4c6;--teal-d:#1f7f8f;--line:#26414b}}
+:root[data-theme="dark"]{--bg:#0e1a20;--surface:#15262e;--ink:#e8f0f2;--muted:#9db3bb;--teal:#3fb4c6;--teal-d:#1f7f8f;--line:#26414b}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Public Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Public Sans",system-ui,sans-serif;line-height:1.1;margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.brand{display:flex;align-items:center;gap:10px;font:800 24px "Bricolage Grotesque",sans-serif;color:var(--ink);text-decoration:none}
+nav a{color:var(--muted);text-decoration:none;margin-left:20px;font-weight:500}
+nav a:hover,nav a:focus-visible{color:var(--teal)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.hero{padding:56px 0 72px;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(38px,6vw,68px);font-weight:800;letter-spacing:-.02em}
+.hero p{font-size:20px;color:var(--muted);max-width:34em;margin:20px 0 28px}
+.btn{display:inline-block;background:var(--sun);color:#14232b;font-weight:600;padding:14px 26px;border-radius:999px;text-decoration:none;border:0;font-size:17px;cursor:pointer;font-family:inherit}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--line);margin-left:10px}
+.sign{width:100%;max-width:300px;justify-self:center}
+section{padding:64px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(28px,4vw,42px);font-weight:700;margin-bottom:12px}
+.lead{color:var(--muted);max-width:40em;margin:0 0 32px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:24px;position:relative}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-16px;left:20px;background:var(--teal);color:var(--on-teal);width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font:700 16px "Bricolage Grotesque",sans-serif}
+.step h3{font-size:22px;margin:6px 0 8px}.step p{margin:0;color:var(--muted)}
+.progs{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:36px}
+.prog{padding:18px 20px;border-left:5px solid var(--sun);background:var(--surface)}
+.prog h3{font-size:20px;margin-bottom:4px}.prog p{margin:0;color:var(--muted);font-size:16px}
+.money{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start}
+.bar{display:flex;height:48px;border-radius:6px;overflow:hidden;margin:6px 0 20px}
+.bar span{display:block}
+.rows{list-style:none;padding:0;margin:0}
+.rows li{display:grid;grid-template-columns:18px 1fr auto;gap:12px;align-items:start;padding:12px 0;border-bottom:1px solid var(--line)}
+.rows i{width:14px;height:14px;border-radius:3px;margin-top:6px}
+.rows small{display:block;color:var(--muted);font-size:15px}
+.rows b{font-family:"Bricolage Grotesque",sans-serif;font-size:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:24px}
+.card h3{font-size:22px;margin-bottom:10px}.card ul{margin:0;padding-left:20px;color:var(--muted)}
+.brandgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.logos{display:grid;gap:16px}
+.lg{border-radius:6px;padding:28px;display:flex;align-items:center;gap:14px;font:800 34px "Bricolage Grotesque",sans-serif;border:1px solid var(--line)}
+.sw{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.sw div{width:84px;height:64px;border-radius:6px;font-size:13px;padding:6px 8px;display:flex;align-items:flex-end;border:1px solid var(--line)}
+form{display:grid;gap:12px;max-width:520px}
+label{font-weight:600;font-size:15px}
+input,textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);font:inherit}
+#ok{display:none;padding:14px 18px;border-left:5px solid var(--teal);background:var(--surface);max-width:520px}
+footer{padding:36px 0;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+.tbl{overflow-x:auto}
+@media (max-width:760px){.hero,.money,.brandgrid{grid-template-columns:1fr}.steps,.progs{grid-template-columns:1fr}.sign{max-width:200px}nav a{margin-left:12px}.btn.alt{margin:10px 0 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="brand" href="#top" aria-label="Kelrodis"><svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0f6b7a"/><rect x="29" y="10" width="6" height="46" rx="3" fill="#fff"/><path d="M35 14h16l6 6-6 6H35z" fill="#f5b700"/><path d="M29 30H13l-6 6 6 6h16z" fill="#fff"/></svg>Kelrodis</a>
+<nav><a href="#kaip">Kaip veikia</a><a href="#pajamos">Pajamos</a><a href="#zenklas">Ženklas</a><a href="#kontaktai">Kontaktai</a></nav>
+</header>
+
+<div class="hero" id="top">
+<div>
+<h1>Kiekvienas jaunuolis nusipelno žmogaus, kuris parodo kryptį.</h1>
+<p>Kelrodis jungia 14–19 metų moksleivius mažesniuose miestuose su savanoriais mentoriais ir nemokama mokymosi pagalba.</p>
+<a class="btn" href="#kontaktai">Tapti mentoriumi</a><a class="btn alt" href="#kontaktai">Registruoti jaunuolį</a>
+</div>
+<svg class="sign" viewBox="0 0 200 240" role="img" aria-label="Kelrodžio ženklas su dviem rodyklėmis"><rect x="92" y="20" width="16" height="210" rx="8" fill="var(--teal)"/><path d="M108 40h66l20 24-20 24h-66z" fill="var(--sun)"/><path d="M92 106H34L8 130l26 24h58z" fill="var(--teal-d)"/><path d="M108 170h50l18 20-18 20h-50z" fill="var(--teal)" opacity=".55"/></svg>
+</div>
+
+<section id="kaip">
+<h2>Kaip veikia</h2>
+<p class="lead">Paprastas ciklas, kurį gali valdyti nedidelė komanda ir savanoriai.</p>
+<div class="steps">
+<div class="step"><h3>Pora</h3><p>Jaunuolis užpildo trumpą anketą. Koordinatorius per savaitę parenka mentorių pagal interesus ir mokomuosius dalykus.</p></div>
+<div class="step"><h3>Susitikimai</h3><p>Kartą per savaitę 1,5 val. mokomasi, planuojama ateitis ir sprendžiamos kasdienės problemos. Gyvai arba nuotoliu.</p></div>
+<div class="step"><h3>Rezultatas</h3><p>Po 6 mėnesių kartu peržiūrimi tikslai: pažymiai, pasirinktas kelias, stojimo ar darbo planas.</p></div>
+</div>
+<div class="progs">
+<div class="prog"><h3>Mentorystė 1:1</h3><p>Nuolatinis pokalbių ir paramos ryšys su suaugusiuoju savanoriu.</p></div>
+<div class="prog"><h3>Šeštadienio klasė</h3><p>Nemokamos matematikos, anglų kalbos ir programavimo pamokos mažoms grupėms.</p></div>
+<div class="prog"><h3>Karjeros dienos</h3><p>Vizitai į vietos įmones ir universitetus, pokalbiai su specialistais.</p></div>
+<div class="prog"><h3>Stipendijų fondas</h3><p>Maža parama knygoms, kursams ar kelionei į stojimo egzaminus.</p></div>
+</div>
+</section>
+
+<section id="pajamos">
+<h2>Iš ko gyvensime</h2>
+<p class="lead">Pavyzdinis pirmųjų metų biudžetas: 60 000 €. Skaičiai yra tikslai, o ne garantijos. Prieš teikdami paraiškas pasitikslinkite aktualias sąlygas.</p>
+<div class="money">
+<div>
+<div class="bar" role="img" aria-label="Pajamų struktūra: 30 % savivaldybė, 25 % fondai, 20 % gyventojų parama, 15 % verslas, 10 % paslaugos">
+<span style="width:30%;background:#0f6b7a"></span><span style="width:25%;background:#f5b700"></span><span style="width:20%;background:#3fb4c6"></span><span style="width:15%;background:#e07a3f"></span><span style="width:10%;background:#7c8f97"></span></div>
+<ul class="rows">
+<li><i style="background:#0f6b7a"></i><div>Savivaldybės ir ministerijų projektai<small>Jaunimo reikalų ir švietimo programos, vietos NVO taryba</small></div><b>18 000 €</b></li>
+<li><i style="background:#f5b700"></i><div>Fondai ir ES programos<small>Erasmus+ jaunimo projektai, privačios fondų programos</small></div><b>15 000 €</b></li>
+<li><i style="background:#3fb4c6"></i><div>Gyventojų parama<small>Pajamų mokesčio dalis ir mėnesiniai aukotojai</small></div><b>12 000 €</b></li>
+<li><i style="background:#e07a3f"></i><div>Verslo rėmėjai<small>Vietos įmonės, remiančios klases ir stipendijas</small></div><b>9 000 €</b></li>
+<li><i style="background:#7c8f97"></i><div>Mokamos paslaugos<small>Mentorystės mokymai įmonėms, renginiai</small></div><b>6 000 €</b></li>
+</ul>
+</div>
+<div class="card">
+<h3>Kur keliauja pinigai</h3>
+<ul>
+<li>Koordinatorius (0,5 etato): 24 000 €</li>
+<li>Mentorių mokymai ir saugumas: 6 000 €</li>
+<li>Šeštadienio klasė, patalpos, priemonės: 12 000 €</li>
+<li>Stipendijų fondas: 9 000 €</li>
+<li>Svetainė, komunikacija, apskaita: 6 000 €</li>
+<li>Rezervas: 3 000 €</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="zenklas">
+<h2>Prekės ženklas</h2>
+<p class="lead">Kelrodis žymi kryptį, bet neina už jaunuolį. Ženklas paprastas, šiltas ir lengvai atpažįstamas net mažame dydyje.</p>
+<div class="brandgrid">
+<div class="logos">
+<div class="lg" style="background:#fff;color:#14232b"><svg width="56" height="56" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0f6b7a"/><rect x="29" y="10" width="6" height="46" rx="3" fill="#fff"/><path d="M35 14h16l6 6-6 6H35z" fill="#f5b700"/><path d="M29 30H13l-6 6 6 6h16z" fill="#fff"/></svg>Kelrodis</div>
+<div class="lg" style="background:#0f6b7a;color:#fff"><svg width="56" height="56" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#fff"/><rect x="29" y="10" width="6" height="46" rx="3" fill="#0f6b7a"/><path d="M35 14h16l6 6-6 6H35z" fill="#f5b700"/><path d="M29 30H13l-6 6 6 6h16z" fill="#0f6b7a"/></svg>Kelrodis</div>
+</div>
+<div class="card">
+<h3>Ženklo taisyklės</h3>
+<ul>
+<li>Stulpas reiškia stabilų suaugusįjį, o dvi lentelės reiškia kelis galimus kelius.</li>
+<li>Žodžiai: Bricolage Grotesque antraštėms, Public Sans tekstui.</li>
+<li>Tonas: paprastas, šiltas, be skambių frazių.</li>
+</ul>
+<div class="sw">
+<div style="background:#0f6b7a;color:#fff">Jūros #0f6b7a</div>
+<div style="background:#f5b700">Saulė #f5b700</div>
+<div style="background:#14232b;color:#fff">Rašalas #14232b</div>
+<div style="background:#f1f5f6">Rūkas #f1f5f6</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="kontaktai">
+<h2>Prisijunkite</h2>
+<p class="lead">Parašykite, ar norite būti mentoriumi, registruoti jaunuolį ar paremti veiklą. Atsakysime per tris darbo dienas.</p>
+<form id="f">
+<div><label for="n">Vardas</label><input id="n" required></div>
+<div><label for="e">El. paštas</label><input id="e" type="email" required></div>
+<div><label for="m">Kaip norite prisidėti?</label><textarea id="m" rows="4"></textarea></div>
+<button class="btn" type="submit">Siųsti žinutę</button>
+</form>
+<div id="ok" role="status">Ačiū! Žinutę gavome ir netrukus susisieksime.</div>
+</section>
+
+<footer>Kelrodis, viešoji įstaiga, Tauragė. Duomenys ir kontaktai yra pavyzdiniai.</footer>
+</div>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();this.style.display='none';document.getElementById('ok').style.display='block'});
+</script>
+</body>
+</html>
